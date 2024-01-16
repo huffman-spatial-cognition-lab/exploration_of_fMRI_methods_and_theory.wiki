@@ -5,4 +5,4 @@ In my classes, I use JupyterHub, which was set up by IT at Colby College. This m
 pip install -U nilearn
 ```
 
-Now, [please move on to Step 3](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Home/_edit#step-3-run-the-notebooks) for instructions on how to run the notebooks.
+Now, [please move on to Step 3](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Home/#step-3-run-the-notebooks) for instructions on how to run the notebooks.
