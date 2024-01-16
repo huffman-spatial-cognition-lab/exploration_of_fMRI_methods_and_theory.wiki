@@ -25,4 +25,4 @@ Then, you can install Nilearn:
 pip install -U nilearn
 ```
 
-Now, [please move on to Step 3](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki#step-3-run-the-notebooks) for instructions on how to run the notebooks.
+Now, [please click here to move on to Step 3](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki#step-3-run-the-notebooks) for instructions on how to run the notebooks.
