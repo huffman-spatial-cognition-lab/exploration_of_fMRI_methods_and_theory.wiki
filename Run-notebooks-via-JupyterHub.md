@@ -1,2 +1,4 @@
 # Information about how to run the notebooks via JupyterHub
 If you run the notebooks via JupyterHub (Step 2, Method 1), then you will launch JupyterHub (likely by navigating to the proper page in your web browser), then you will upload the file by clicking on "Upload" and then navigate to the location in which you saved the notebook and select your desired file. Then, be sure to click on the blue "Upload" button and the file should open automatically. You are now ready to run the notebook!
+
+Note that I also have video walkthroughs for these analysis notebooks, which you can find [here for Exploration: Activation Analysis](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Video-walkthrough:-Activation-analysis) and [here for Exploration: Multivariate pattern analysis (MVPA)](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Video-walkthrough:-MVPA).
