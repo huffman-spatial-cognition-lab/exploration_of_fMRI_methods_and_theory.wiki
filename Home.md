@@ -22,7 +22,7 @@ The JupyterHub option is nice because it will give students access to Python not
 [Please visit this page to learn about setting up Google Colaboratory.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Preparing-Google-Colaboratory)
 
 ## Step 3: Run the notebooks!
-Here, there are three methods for running the notebooks, which directly correspond to the method you chose in Step 2, thus please follow the same method here.
+Here, there are three methods for running the notebooks, which directly correspond to the method you chose in Step 2, thus please follow the same method here. Note that I also have video walkthroughs for these analysis notebooks, which you can find [below](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Home/#video-walkthroughs-of-the-python-notebooks).
 
 ### Method 1: JupyterHub (via your institution)
 [Please visit this page to learn about how to run the notebooks via JupyterHub.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Run-notebooks-via-JupyterHub)
@@ -32,6 +32,14 @@ Here, there are three methods for running the notebooks, which directly correspo
 
 ### Method 3: Google Colaboratory
 [Please visit this page to learn about how to run the notebooks via Google Colaboratory.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Run-notebooks-via-Google-Colaboratory)
+
+## Video walkthroughs of the Python Notebooks
+I also provide video walkthroughs of the two Python notebooks.
+### Exploration: Activation analysis
+[Please visit this page to view my video walkthroughs for the Exploration: Activation analysis.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Video-walkthrough:-Activation-analysis)
+
+### Multivariate Pattern Analysis (MVPA)
+[Please visit this page to view my video walkthroughs for the Exploration: Multivariate Pattern Analysis (MVPA).](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Video-walkthrough:-MVPA)
 
 ## Please contact me with questions or feedback!
 You are hopefully up and running with the notebooks! If you have any trouble with any of these steps, then please let me know. I am eager to make these resources as helpful as possible, so please reach out to me (Derek J. Huffman) with any questions, suggestions, or feedback of any kind.
