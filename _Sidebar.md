@@ -1,4 +1,4 @@
-# Pages
+# Wiki pages
 [Home](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki)
 * Step 1: Download the code
     * [Downloading the code](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Downloading-code)
