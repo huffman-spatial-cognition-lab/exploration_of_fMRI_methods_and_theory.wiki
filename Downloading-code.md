@@ -1,5 +1,3 @@
-## Step 1: Get the code onto your computer! 
-The first order of business is to get the code from this repository onto your computer (or JupyterHub, etc.), and there are two basic methods here:
 # Get the code from GitHub onto your machine
 The first order of business is to get the code from this repository onto your machine (or JupyterHub, etc.), and there are two basic methods here:
 
