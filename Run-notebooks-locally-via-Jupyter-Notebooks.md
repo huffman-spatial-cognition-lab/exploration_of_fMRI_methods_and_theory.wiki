@@ -25,3 +25,5 @@ Click on the icon for Jupyter Notebooks.
 ## Both methods:
 ### Step 3: Upload the Python notebook
 Then, the Jupyter Notebook will open in a web browser. Now, you can upload the notebook by clicking on "Upload" and then navigate to the location in which you saved the notebook and select your desired file. Then, be sure to click on the blue "Upload" button and the file should open automatically. You are now ready to run the notebook!
+
+Note that I also have video walkthroughs for these analysis notebooks, which you can find [here for Exploration: Activation Analysis](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Video-walkthrough:-Activation-analysis) and [here for Exploration: Multivariate pattern analysis (MVPA)](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Video-walkthrough:-MVPA).
