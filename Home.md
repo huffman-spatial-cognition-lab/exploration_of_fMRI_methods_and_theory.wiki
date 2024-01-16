@@ -1,48 +1,18 @@
 # Documentation for the exploration_of_fMRI_methods_and_theory
 Welcome to the exploration_of_fMRI_methods_and_theory wiki! Here, I will describe how to get things up and running for the Python notebooks.
 
-## Step 1: Get the code onto your machine! 
-[Please visit this page to learn about how you can get the code from the GitHub repository onto your machine.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Downloading-code)
+## Step 1: Access the code in this repository! 
+[Please visit this page to learn about how you can access the code.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Downloading-code)
 
-Please move on to Step 2 (below) for instructions on how to get your machine ready to run the notebooks.
-
-# Step 2: Get your machine ready for running the notebooks!
-## Method 1: JupyterHub (via your institution)
-In my classes, I use JupyterHub, which was set up by IT at Colby College. This method is very easy for me because it allows all students in my class to access Python via a web browser and we can all have access to data drives at the College. IT installed the relevant packages (nilearn), and everything runs smoothly. Thus, you would simply need to have your IT department (or yourself if you have the proper permissions) install nilearn:
-
-```bash
-pip install -U nilearn
-```
-
-Please move on to Step 3 (below) for instructions on how to run the notebooks.
+## Step 2: Get your machine ready for running the notebooks!
+### Method 1: JupyterHub (via your institution)
+[Please visit this page to learn about setting up JupyterHub.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Preparing-JupyterHub)
 
 ### Method 2: Local installation (Jupyter Notebooks via Anaconda)
-Another option is to install Jupyter Notebooks locally on a computer (e.g., on a physical computer in a computer lab). Here, I would highly recommend using Anaconda. You can download Anaconda here: https://www.anaconda.com/download
-
-Then, I recommend that you create a new environment, so that any packages we download, etc. will not change your base environment. This will also be desirable because you can specify certain versions of Python and nilearn, though that should not be necessary for the purpose of these notebooks. To create a new environment, you will use the Anaconda Powerpromt (Windows) or Terminal (Mac, Linux) and type the following:
-
-```bash
-conda create --name neuro --clone base
-```
-
-Then, you will need to activate that environment (note: you need to do this every time that you open Anaconda Viewer, Anaconda Powerpromt, or Terminal):
-
-```bash
-conda activate neuro
-```
-
-Then, you can install nilearn:
-
-```bash
-pip install -U nilearn
-```
-
-Please move on to Step 3 (below) for instructions on how to run the notebooks.
+[Please visit this page to learn about setting up a local installation of Jupyter Notebooks.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Preparing-a-local-installation-of-Jupyter-Notebooks)
 
 ### Method 3: Google Colaboratory (no installation required)
-Google Colaboratory offers a straightforward method for running Python notebooks, with absolutely no installation of any software required. The only requirement is that students would have to have a Google account (e.g., via Gmail); however, you might even be able to think up workarounds for this requirement (e.g., if you set up a Google account that your students could share for your classes, but this might be difficult because everybody would have access to all of the files). Thus, literally all that you have to do is give students access to the Colaboratory file and they can work with it. 
-
-Please move on to Step 3 (below) for instructions on how to run the notebooks.
+[Please visit this page to learn about setting up Google Colaboratory.](https://github.com/huffman-spatial-cognition-lab/exploration_of_fMRI_methods_and_theory/wiki/Preparing-Google-Colaboratory)
 
 ## Step 3: Run the notebooks!
 Here, there are three methods for running the notebooks, which directly correspond to the method you chose in Step 2:
