@@ -1,1 +1,1 @@
-Here, I provide information about my videos for running the Exploration: Multivariate pattern analysis (MVPA).
+Here, I provide information about my videos for running the Exploration: Multivariate pattern analysis (MVPA). Note, I will upload information here as soon as I get everything up on YouTube. In the meantime, please contact me (Derek J. Huffman) if you would like access to the videos and I will be happy to share them with you.
